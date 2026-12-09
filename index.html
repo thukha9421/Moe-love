@@ -65,7 +65,6 @@
       position: relative;
     }
 
-    /* Ambient animated light orbs */
     .ambient-orb {
       position: fixed;
       border-radius: 50%;
@@ -114,7 +113,6 @@
       z-index: 2;
     }
 
-    /* Header / Navbar */
     header {
       position: sticky;
       top: 0;
@@ -282,7 +280,6 @@
       background: rgba(34, 211, 238, 0.08);
     }
 
-    /* Hero Section + 3D CSS Globe with Orbiting Airplane */
     .hero {
       padding: 46px 0 32px;
     }
@@ -354,7 +351,6 @@
       margin-bottom: 26px;
     }
 
-    /* Country Flags Strip */
     .flag-strip-label {
       font-size: 0.78rem;
       text-transform: uppercase;
@@ -404,7 +400,6 @@
       display: inline-flex;
     }
 
-    /* 3D CSS Globe Stage */
     .globe-stage {
       position: relative;
       display: grid;
@@ -428,7 +423,6 @@
       50% { transform: scale(1.08); opacity: 1; }
     }
 
-    /* Outer glowing ring around globe */
     .globe-outer-ring {
       position: absolute;
       width: 334px;
@@ -445,7 +439,6 @@
       to { transform: rotate(360deg); }
     }
 
-    /* 3D Globe Sphere */
     .globe-3d {
       position: relative;
       width: 268px;
@@ -461,7 +454,6 @@
       background: radial-gradient(circle at 30% 28%, #1d4ed8 0%, #0f172a 68%, #040814 100%);
     }
 
-    /* Rotating map & neon latitude/longitude grid */
     .globe-surface {
       position: absolute;
       inset: -10%;
@@ -496,7 +488,6 @@
       100% { transform: translateX(0px) rotate(8deg); }
     }
 
-    /* Specular glass highlight */
     .globe-shine {
       position: absolute;
       inset: 0;
@@ -505,7 +496,6 @@
       pointer-events: none;
     }
 
-    /* 3D Tilted Flight Orbit Ring */
     .flight-orbit {
       position: absolute;
       width: 368px;
@@ -568,7 +558,6 @@
       fill: #ffffff;
     }
 
-    /* Floating telemetry pills around globe */
     .orbit-tag {
       position: absolute;
       padding: 7px 12px;
@@ -608,7 +597,6 @@
       50% { transform: translateY(-6px); }
     }
 
-    /* Stats Bar */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -645,7 +633,6 @@
       margin-top: 2px;
     }
 
-    /* Section Headings */
     .section-head {
       display: flex;
       align-items: flex-end;
@@ -675,7 +662,6 @@
       max-width: 560px;
     }
 
-    /* Pathway Cards Grid (GED, IGCSE, OSSD, HNC/HND, Myanmar G12) */
     .pathways-section {
       padding: 16px 0 42px;
     }
@@ -771,7 +757,6 @@
       margin-top: 4px;
     }
 
-    /* Filter & Search Hub */
     .news-section {
       padding: 16px 0 56px;
     }
@@ -863,7 +848,6 @@
       color: #041014;
     }
 
-    /* News Cards Grid */
     .news-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(355px, 1fr));
@@ -1099,7 +1083,6 @@
       color: #050914;
     }
 
-    /* Comparison Table */
     .compare-section {
       padding: 12px 0 56px;
     }
@@ -1139,7 +1122,6 @@
       background: rgba(34, 211, 238, 0.04);
     }
 
-    /* Empty state */
     .empty-state {
       grid-column: 1 / -1;
       text-align: center;
@@ -1160,7 +1142,6 @@
       margin-bottom: 16px;
     }
 
-    /* Modals (Publish News + Article Reader) */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -1318,7 +1299,6 @@
       color: var(--text-primary);
     }
 
-    /* Toast Notification */
     .toast {
       position: fixed;
       bottom: 22px;
@@ -1410,7 +1390,6 @@
   <div class="ambient-orb orb-2"></div>
   <div class="ambient-orb orb-3"></div>
 
-  <!-- Header -->
   <header>
     <div class="container nav-inner">
       <a href="#" class="brand">
@@ -1444,7 +1423,6 @@
   </header>
 
   <main class="container">
-    <!-- Hero Section -->
     <section class="hero">
       <div class="hero-grid">
         <div>
@@ -1471,7 +1449,6 @@
           <div class="country-strip" id="countryChipBar"></div>
         </div>
 
-        <!-- 3D Globe + Orbiting Glowing Airplane -->
         <div class="globe-stage" aria-label="3D Globe with orbiting airplane">
           <div class="globe-aura"></div>
           <div class="globe-outer-ring"></div>
@@ -1499,10 +1476,9 @@
       </div>
     </section>
 
-    <!-- Stats Row -->
     <section class="stats-grid" aria-label="Portal Statistics">
       <div class="stat-card">
-        <div class="stat-num" id="statTotalNews">8</div>
+        <div class="stat-num" id="statTotalNews">9</div>
         <div class="stat-label" data-i18n="statTotalNews">Active News &amp; Guides</div>
       </div>
       <div class="stat-card">
@@ -1514,12 +1490,11 @@
         <div class="stat-label" data-i18n="statTests">IELTS · PTE · Duolingo</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num">9</div>
+        <div class="stat-num">10</div>
         <div class="stat-label" data-i18n="statCountries">Study Destinations</div>
       </div>
     </section>
 
-    <!-- Qualifications / Pathways Section -->
     <section class="pathways-section" id="pathways">
       <div class="section-head">
         <div>
@@ -1533,7 +1508,6 @@
       <div class="pathway-grid" id="pathwayCardsGrid"></div>
     </section>
 
-    <!-- Filter & News Feed Section -->
     <section class="news-section" id="news-feed">
       <div class="section-head">
         <div>
@@ -1573,7 +1547,6 @@
       <div class="news-grid" id="newsCardsGrid"></div>
     </section>
 
-    <!-- Annual Tuition, Part-Time Work & English Comparison Table -->
     <section class="compare-section" id="comparison">
       <div class="section-head">
         <div>
@@ -1603,7 +1576,6 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer>
     <div class="container footer-inner">
       <div>
@@ -1613,7 +1585,6 @@
     </div>
   </footer>
 
-  <!-- Publish News Modal -->
   <div class="modal-backdrop" id="publishModal" role="dialog" aria-modal="true" aria-labelledby="publishModalTitle">
     <div class="modal-card">
       <div class="modal-header">
@@ -1625,7 +1596,7 @@
         <div class="form-grid">
           <div class="form-full">
             <label class="form-label" for="newsTitleInput" data-i18n="lblTitle">News Headline *</label>
-            <input type="text" id="newsTitleInput" class="input-box" required placeholder="e.g., Arizona State University Accepts GED + Duolingo 105" />
+            <input type="text" id="newsTitleInput" class="input-box" required placeholder="e.g., University of Pécs (Hungary) — English Degrees & Stipendium Hungaricum" />
           </div>
 
           <div>
@@ -1635,31 +1606,31 @@
 
           <div>
             <label class="form-label" for="newsUniInput" data-i18n="lblUni">University / Institution *</label>
-            <input type="text" id="newsUniInput" class="input-box" required placeholder="e.g., Arizona State University" />
+            <input type="text" id="newsUniInput" class="input-box" required placeholder="e.g., University of Pécs" />
           </div>
 
           <div>
             <label class="form-label" for="newsCostInput" data-i18n="lblCost">Annual Tuition / Cost (per year) *</label>
-            <input type="text" id="newsCostInput" class="input-box" required placeholder="e.g., $14,500 / year" />
+            <input type="text" id="newsCostInput" class="input-box" required placeholder="e.g., €4,000 – €7,000 / year (~$6,800/yr Engineering)" />
           </div>
 
           <div>
             <label class="form-label" for="newsCostTierSelect" data-i18n="lblCostTier">Cost Bracket (for filtering) *</label>
             <select id="newsCostTierSelect" class="select-box">
-              <option value="low" data-i18n="costLow">Under $12,000 / year</option>
-              <option value="mid" selected data-i18n="costMid">$12,000 – $25,000 / year</option>
+              <option value="low" selected data-i18n="costLow">Under $12,000 / year</option>
+              <option value="mid" data-i18n="costMid">$12,000 – $25,000 / year</option>
               <option value="high" data-i18n="costHigh">Over $25,000 / year</option>
             </select>
           </div>
 
           <div>
             <label class="form-label" for="newsWorkInput" data-i18n="lblWork">Part-Time Job Allowance *</label>
-            <input type="text" id="newsWorkInput" class="input-box" required placeholder="e.g., 20 hrs/wk on-campus ($14–$18/hr)" />
+            <input type="text" id="newsWorkInput" class="input-box" required placeholder="e.g., Term part-time & break work (student permit rules)" />
           </div>
 
           <div>
             <label class="form-label" for="newsScholInput" data-i18n="lblSchol">Scholarship / Aid Info</label>
-            <input type="text" id="newsScholInput" class="input-box" placeholder="e.g., New American Merit Award up to $10,000/yr" />
+            <input type="text" id="newsScholInput" class="input-box" placeholder="e.g., Stipendium Hungaricum (tuition-free + stipend & dorm aid)" />
           </div>
 
           <div class="form-full">
@@ -1674,7 +1645,7 @@
 
           <div class="form-full">
             <label class="form-label" for="newsScoreDetailInput" data-i18n="lblScoreDetail">Specific Score Requirements</label>
-            <input type="text" id="newsScoreDetailInput" class="input-box" placeholder="e.g., IELTS 6.0 (no band < 5.5) / PTE 53 / Duolingo 105" />
+            <input type="text" id="newsScoreDetailInput" class="input-box" placeholder="e.g., IELTS 6.0 (min 5.5) / Duolingo 115 / PTE 59" />
           </div>
 
           <div class="form-full">
@@ -1691,7 +1662,6 @@
     </div>
   </div>
 
-  <!-- Article Reader Modal -->
   <div class="modal-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
     <div class="modal-card">
       <div class="modal-header">
@@ -1702,7 +1672,6 @@
     </div>
   </div>
 
-  <!-- Toast -->
   <div class="toast" id="toastBox" role="status" aria-live="polite"></div>
 
   <script>
@@ -1715,6 +1684,7 @@
       { id: "Canada", en: "Canada", my: "ကနေဒါ (Canada)" },
       { id: "Australia", en: "Australia", my: "သြစတြေးလျ (Australia)" },
       { id: "Germany", en: "Germany", my: "ဂျာမနီ (Germany)" },
+      { id: "Hungary", en: "Hungary", my: "ဟန်ဂေရီ (Hungary)" },
       { id: "Japan", en: "Japan", my: "ဂျပန် (Japan)" },
       { id: "Singapore", en: "Singapore", my: "စင်ကာပူ (Singapore)" },
       { id: "Malaysia", en: "Malaysia", my: "မလေးရှား (Malaysia)" },
@@ -1737,7 +1707,7 @@
         myTitle: "IGCSE နောက်ခံလမ်းကြောင်း",
         enDesc: "Cambridge/Pearson international secondary credential leading into Foundation Year, A-Level/Diploma, or direct entry in UK, Singapore, Malaysia & Australia.",
         myDesc: "ယူကေ၊ စင်ကာပူ၊ မလေးရှားနှင့် သြစတြေးလျရှိ Foundation Year သို့မဟုတ် ဒီပလိုမာ/ဘွဲ့လမ်းကြောင်းများသို့ တက်ရောက်နိုင်သည်။",
-        unis: ["Univ of Sheffield", "SIM Global", "Sunway Univ", "Monash College"]
+        unis: ["Univ of Sheffield", "SIM Global", "Univ of Pécs", "Monash College"]
       },
       "OSSD": {
         enTitle: "OSSD Pathway",
@@ -1758,11 +1728,29 @@
         myTitle: "မြန်မာ Grade 12 လမ်းကြောင်း",
         enDesc: "Myanmar Basic Education High School completion pathways into international foundation/diploma tracks and select regional & global universities.",
         myDesc: "မြန်မာ Grade 12 ပြီးမြောက်သူများအတွက် နိုင်ငံတကာ Foundation / Diploma နှင့် ဒေသတွင်း/နိုင်ငံခြားတက္ကသိုလ် လမ်းကြောင်းများ။",
-        unis: ["INTI / Taylor's", "RMIT / Navitas", "Bangkok Univ", "Studienkolleg"]
+        unis: ["Univ of Pécs", "INTI / Taylor's", "RMIT / Navitas", "Bangkok Univ"]
       }
     };
 
     const INITIAL_NEWS = [
+      {
+        id: "seed-pecs-hu-0",
+        country: "Hungary",
+        university: "University of Pécs",
+        qualifications: ["IGCSE", "Myanmar G12", "OSSD"],
+        englishTests: ["IELTS", "Duolingo", "PTE"],
+        scoreDetail: "IELTS 6.0 (min 5.5) / Duolingo 115 / PTE 59",
+        costPerYear: "€4,000 – €7,000 / year (~$6,800/yr Eng)",
+        costTier: "low",
+        partTimeWork: "Term part-time & break work (student permit rules)",
+        scholarship: "Stipendium Hungaricum (tuition-free + stipend & dorm aid)",
+        date: "2026-12-05",
+        isCustom: false,
+        enTitle: "University of Pécs (Hungary) — English Degrees, IELTS/Duolingo & Stipendium Hungaricum",
+        enSummary: "University of Pécs in Hungary offers English-taught Bachelor's programs across Business, Engineering, Sciences, and Humanities, with affordable annual tuition (~€4,000–€7,000/yr or ~$6,800/yr for engineering tracks) and Stipendium Hungaricum scholarship options.",
+        myTitle: "ဟန်ဂေရီနိုင်ငံ University of Pécs — English ဘွဲ့သင်တန်းများ၊ IELTS/Duolingo နှင့် Stipendium Hungaricum",
+        mySummary: "ဟန်ဂေရီနိုင်ငံရှိ University of Pécs တွင် Business, Engineering, Sciences နှင့် Humanities ဘွဲ့သင်တန်းများကို English ဘာသာဖြင့် တက်ရောက်နိုင်ပြီး ၁ နှစ်တာ ကျူရှင်စရိတ်သက်သာမှုနှင့် Stipendium Hungaricum စကောလားရှစ် အခွင့်အလမ်းများ ရှိပါသည်။"
+      },
       {
         id: "seed-ged-usa-1",
         country: "USA",
@@ -1951,6 +1939,14 @@
         aid: "Very low public tuition; DAAD & grants"
       },
       {
+        country: "Hungary",
+        quals: "IGCSE, Myanmar G12, OSSD",
+        eng: "IELTS 6.0+ / Duolingo 115+ / PTE 59+",
+        cost: "€4,000 – €7,000 / yr (~$6.8k Eng)",
+        work: "Term part-time & break work (permit rules)",
+        aid: "Stipendium Hungaricum & faculty grants"
+      },
+      {
         country: "Japan",
         quals: "Myanmar G12, GED, IGCSE, OSSD",
         eng: "IELTS 5.5–6.0 / JLPT or EJU (track-based)",
@@ -2014,7 +2010,7 @@
         newsTitle: "Latest Overseas Education News",
         newsSub: "Filter strictly by qualification (e.g., GED-only pathways), English test (IELTS, PTE, Duolingo), country, or annual cost.",
         searchPlaceholder: "Search university, scholarship, city, or keyword...",
-        allCountries: "All Countries (9)",
+        allCountries: "All Countries (10)",
         budgetAll: "All Annual Budgets",
         budgetLow: "Under $12,000 / year",
         budgetMid: "$12,000 – $25,000 / year",
@@ -2100,7 +2096,7 @@
         newsTitle: "နောက်ဆုံးရ နိုင်ငံခြားပညာရေးသတင်းများ",
         newsSub: "GED သီးသန့်စသည့် နောက်ခံ၊ IELTS/PTE/Duolingo၊ နိုင်ငံနှင့် ၁ နှစ်တာ ကုန်ကျစရိတ်အလိုက် စစ်ထုတ်ပါ။",
         searchPlaceholder: "တက္ကသိုလ်၊ စကောလားရှစ်၊ နိုင်ငံ သို့မဟုတ် စကားလုံးရှာရန်...",
-        allCountries: "နိုင်ငံအားလုံး (၉)",
+        allCountries: "နိုင်ငံအားလုံး (၁၀)",
         budgetAll: "၁ နှစ်စရိတ် အားလုံး",
         budgetLow: "$12,000 / နှစ် အောက်",
         budgetMid: "$12,000 – $25,000 / နှစ်",
@@ -2186,6 +2182,8 @@
           return `<svg viewBox="0 0 60 40" width="22" height="15"><rect width="60" height="40" fill="#00008b"/><rect width="30" height="20" fill="#00008b"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="3.5"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.8"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="5.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3"/><circle cx="15" cy="29" r="3.4" fill="#fff"/><circle cx="44" cy="11" r="2.2" fill="#fff"/><circle cx="51" cy="17" r="2.2" fill="#fff"/><circle cx="44" cy="24" r="2.2" fill="#fff"/><circle cx="38" cy="17" r="1.8" fill="#fff"/></svg>`;
         case "Germany":
           return `<svg viewBox="0 0 60 40" width="22" height="15"><rect width="60" height="13.34" fill="#111827"/><rect y="13.34" width="60" height="13.34" fill="#dd0000"/><rect y="26.68" width="60" height="13.34" fill="#ffce00"/></svg>`;
+        case "Hungary":
+          return `<svg viewBox="0 0 60 40" width="22" height="15"><rect width="60" height="13.34" fill="#cd2a3e"/><rect y="13.34" width="60" height="13.34" fill="#ffffff"/><rect y="26.68" width="60" height="13.34" fill="#436f4d"/></svg>`;
         case "Japan":
           return `<svg viewBox="0 0 60 40" width="22" height="15"><rect width="60" height="40" fill="#fff"/><circle cx="30" cy="20" r="10.5" fill="#bc002d"/></svg>`;
         case "Singapore":
@@ -2205,6 +2203,7 @@
         Canada: { top: "#081426", mid: "#0f766e", bot: "#050b14", accent: "#2dd4bf", glow: "#fb7185" },
         Australia: { top: "#071329", mid: "#0369a1", bot: "#050914", accent: "#22d3ee", glow: "#fbbf24" },
         Germany: { top: "#0b0f1d", mid: "#374151", bot: "#05070e", accent: "#fbbf24", glow: "#38bdf8" },
+        Hungary: { top: "#0c1624", mid: "#155e75", bot: "#050914", accent: "#34d399", glow: "#fb7185" },
         Japan: { top: "#130b24", mid: "#6b21a8", bot: "#060814", accent: "#f472b6", glow: "#22d3ee" },
         Singapore: { top: "#071928", mid: "#0e7490", bot: "#040b14", accent: "#22d3ee", glow: "#34d399" },
         Malaysia: { top: "#0a132b", mid: "#1d4ed8", bot: "#050914", accent: "#38bdf8", glow: "#fbbf24" },
@@ -2232,7 +2231,6 @@
           <circle cx="330" cy="46" r="12" fill="#ffffff" opacity="0.24"/>
           <path d="M18 134 Q 170 42 365 56" fill="none" stroke="${p.accent}" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.75"/>
           <polygon points="365,56 355,51 357,61" fill="${p.accent}" opacity="0.9"/>
-          <!-- Campus & skyline silhouettes -->
           <rect x="28" y="96" width="38" height="74" rx="3" fill="#050a18" opacity="0.72"/>
           <rect x="74" y="76" width="46" height="94" rx="3" fill="#050a18" opacity="0.82"/>
           <polygon points="154,68 128,92 180,92" fill="#050a18" opacity="0.85"/>
@@ -2260,9 +2258,7 @@
     function saveCustomNews(list) {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
-      } catch (e) {
-        // Ignore storage quota errors
-      }
+      } catch (e) {}
     }
 
     function getAllNews() {
@@ -2343,7 +2339,7 @@
       `;
 
       const formCountrySelect = document.getElementById("newsCountrySelect");
-      const prevFormCountry = formCountrySelect.value || "USA";
+      const prevFormCountry = formCountrySelect.value || "Hungary";
       formCountrySelect.innerHTML = COUNTRIES.map(c =>
         `<option value="${c.id}" ${c.id === prevFormCountry ? "selected" : ""}>${currentLang === "my" ? c.my : c.en}</option>`
       ).join("");
@@ -2739,7 +2735,6 @@
       }, 2800);
     }
 
-    // Event bindings
     document.getElementById("searchInput").addEventListener("input", e => {
       state.search = e.target.value;
       renderNewsGrid();
@@ -2771,7 +2766,6 @@
       }
     });
 
-    // Initialize default language to 'en' (ENG first)
     (function initApp() {
       try {
         const savedLang = localStorage.getItem(LANG_KEY);
